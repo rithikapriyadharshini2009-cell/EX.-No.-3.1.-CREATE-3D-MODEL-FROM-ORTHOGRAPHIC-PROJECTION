@@ -12,10 +12,9 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
-
+1. Create a new design file and choose the Create Sketch option from the toolbar.
+2. Select the appropriate reference plane on which the sketch needs to be drawn.
+3. Utilize the available sketching tools, such as Line, Circle, Arc, Rectangle, and Polygon, to construct the required 2D sketch according to the given diagram.
 ![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
 
 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
